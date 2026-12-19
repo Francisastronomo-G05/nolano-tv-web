@@ -13,6 +13,7 @@
 h1{font-size:clamp(2.55rem,8vw,4.3rem);line-height:1.04;margin:.25em 0 .12em;letter-spacing:-.06em}h2{font-size:1.3rem;margin:0 0 .65rem;line-height:1.2}
 .credit{margin:0;color:#cddcf1;font-size:.95rem}.intro{margin:1rem 0;max-width:44ch}
 .download{display:inline-flex;align-items:center;gap:.5rem;background:#a3d2ff;color:#112236;border:0;border-radius:.65rem;padding:.65rem 1rem;text-decoration:none;font:inherit;font-weight:750;min-height:44px}.download svg{width:1.1rem;height:1.1rem;flex:none}
+.actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.download.secondary{background:#1b2c44;color:#edf4ff;border:1px solid #56759c}.download:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .details{color:#cddcf1;font-size:.88rem;margin:.55rem 0 0}.cards{display:grid;gap:.9rem;margin-top:1rem}.card{min-width:0;padding:1.1rem 1.25rem;background:#182335;border:1px solid #324560;border-radius:.9rem}
 ol{margin:0;padding-left:1.35rem}li+li{margin-top:.4rem}.note{color:#cddcf1;font-size:.9rem;margin:.85rem 0 0}.note code{font-family:inherit;color:#edf4ff;font-weight:700}
 @media(min-width:740px){.cards{grid-template-columns:1fr 1fr}}
@@ -25,8 +26,9 @@ ol{margin:0;padding-left:1.35rem}li+li{margin-top:.4rem}.note{color:#cddcf1;font
     <h1>Nolano TV</h1>
     <p class="credit">creada por Fco. Manuel Santos Álamo, Piconcillo</p>
     <p class="intro">Reproduce tus propias listas en Android. La app no incluye canales ni suscripciones.</p>
-    <a class="download" href="./nolano-tv.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></svg>Descargar APK</a>
-    <p class="details">Versión v1.15 · Android 7 o posterior · Foto nocturna de Piconcillo en Inicio</p>
+    <div class="actions"><a class="download" href="./nolano-tv.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></svg>Descargar APK</a>
+    <a class="download secondary" href="./enviar-lista.html">Enviar lista a la tele</a></div>
+    <p class="details">Versión 2.0 · Android 7 o posterior · Guía EPG y envío de listas desde el móvil</p>
   </header>
   <div class="cards">
     <section class="card">
@@ -35,17 +37,18 @@ ol{margin:0;padding-left:1.35rem}li+li{margin-top:.4rem}.note{color:#cddcf1;font
         <li>Descarga el APK desde tu móvil Android.</li>
         <li>Abre el archivo desde <strong>Descargas</strong> y toca <strong>Instalar</strong>.</li>
       </ol>
-      <p class="note">La edición de la web se puede instalar junto a la de prueba. En la nueva app tendrás que añadir tu lista otra vez.</p>
+      <p class="note">Si ya usas la versión de esta web, instala la actualización sin desinstalarla para conservar tus listas y favoritos.</p>
       <p class="note"><strong>En Fire TV:</strong> abre la app Downloader, escribe el código <strong>8224946</strong> y pulsa Go. Se descargará este mismo APK.</p>
       <p class="note">Si Android pide permiso para instalar desde el navegador, concédelo solo para esta instalación. Puedes retirarlo al terminar.</p>
     </section>
     <section class="card">
-      <h2>2. Añade tu URL IPTV</h2>
+      <h2>2. Añade tu lista IPTV</h2>
       <ol>
         <li>Abre Nolano TV y toca <strong>Añadir lista</strong>.</li>
-        <li>Elige <strong>URL M3U</strong> y pega el enlace de tu proveedor.</li>
-        <li>Toca <strong>Cargar</strong>. La ventana se cierra y se carga la lista.</li>
+        <li>En la tele, elige <strong>Desde la web</strong>. En el móvil, pulsa <strong>Enviar lista a la tele</strong> y escribe el código de la tele y el enlace M3U.</li>
+        <li>Confirma la carga en la tele. También puedes introducir el enlace directamente con <strong>URL M3U</strong>.</li>
       </ol>
+      <p class="note">La guía EPG muestra los horarios si tu proveedor ofrece datos de programación.</p>
       <p class="note">Usa <code>https://</code> si tu proveedor lo ofrece. La app también acepta <code>http://</code>; en ese caso el tráfico no va cifrado. No compartas un enlace que contenga datos de acceso.</p>
     </section>
   </div>
